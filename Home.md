@@ -6,9 +6,9 @@ You can find instructions on how to use the robot [Here](https://github.com/Pete
 
 The Wiki is broken down into a number of different subsections:
 
-###Instructions on Using Martin the Martini-bot
+###Information on the Creation of the Robot
 - [The Problem/Solution this robot resolves](https://github.com/Peter-Wilson/MartiniBot/wiki/Problem-Solution)
-- [Development Issues](https://github.com/Peter-Wilson/MartiniBot/wiki/Challenges-during-Development)
-- [Future Problems](https://github.com/Peter-Wilson/MartiniBot/wiki/Remaining-Problems)
+- [Challenges During Development](https://github.com/Peter-Wilson/MartiniBot/wiki/Challenges-during-Development)
+- [Remaining Problems](https://github.com/Peter-Wilson/MartiniBot/wiki/Remaining-Problems)
 
 Take a look around and see the robot in action!
